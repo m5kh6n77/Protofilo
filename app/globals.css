@@ -3,6 +3,86 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --color-primary: #00f9c3;
+  --color-primary-alt: #ff014dd9;
+  --color-primary-2nd: #ff494a;
+  --color-primary-3rd: #fdc448;
+  --color-primary-4th: #0071ff;
+  --color-secondary: #060606;
+  --color-white: #ffffff;
+  --color-gray: #9f9f9f;
+  --color-gray-2: #141414;
+  --color-subtitle: #00f985;
+  --background-color-1: #24243557;
+  --background-color-2: #13131d;
+  --background-color-3: #151521;
+  --background-color-4: #242435;
+  --background-color-5: #edf5ff;
+  --color-card: #1b1b1c;
+  --gradient-box: linear-gradient(to right, #5237f9, #ff014f);
+  --gradient-one: linear-gradient(to right bottom, #e42032, #1273eb);
+  --gradient-two: linear-gradient(to right, #ed145b, #4a11eb);
+  --gradient-three: linear-gradient(to right, #03041c, #0612b3);
+  --text-gradient-one: linear-gradient(to right, #e42032, #4a11eb);
+  --color-heading: #ffffff;
+  --color-body: #9f9f9f;
+  --color-dark: #1d1d1d;
+  --color-text-1: #dedede;
+  --color-light-heading: #181c32;
+  --color-light-body: #65676b;
+  --color-border-white: #00000024;
+  --color-midgray: #878787;
+  --color-light: #e4e6ea;
+  --color-lighter: #ced0d4;
+  --color-lightest: #f0f2f5;
+  --color-border: #ffffff14;
+  --color-white: #ffffff;
+  --color-white-75: rgba(255, 255, 255, 0.75);
+  --color-success: #3eb75e;
+  --color-danger: #ff0003;
+  --color-warning: #ff8f3c;
+  --color-info: #1ba2db;
+  --color-facebook: #3b5997;
+  --color-twitter: #1ba1f2;
+  --color-youtube: #ed4141;
+  --color-linkedin: #0077b5;
+  --color-pinterest: #e60022;
+  --color-instagram: #c231a1;
+  --color-vimeo: #00adef;
+  --color-twitch: #6441a3;
+  --color-discord: #7289da;
+  /* --font-primary: "Rajdhani", sans-serif;
+  --font-secondary: "Rubik", sans-serif; */
+  --font-three: "fontawesome";
+  --p-light: 300;
+  --p-regular: 400;
+  --p-medium: 500;
+  --p-semi-bold: 600;
+  --p-bold: 700;
+  --p-extra-bold: 800;
+  --p-black: 900;
+  --s-light: 300;
+  --s-regular: 400;
+  --s-medium: 500;
+  --s-semi-bold: 600;
+  --s-bold: 700;
+  --s-extra-bold: 800;
+  --s-black: 900;
+  --border-width: 2px;
+  --radius: 4px;
+  --transition: all 0.4s ease-in-out;
+  --font-size-b1: 16px;
+  --font-size-b2: 18px;
+  --font-size-b3: 22px;
+  --line-height-b1: 1.75;
+  --line-height-b2: 1.6;
+  --line-height-b3: 1.7;
+  --h1: 60px;
+  --h2: 36px;
+  --h3: 27px;
+  --h4: 24px;
+  --h5: 20px;
+  --h6: 18px;
 }
 
 @theme inline {
@@ -10,6 +90,85 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-primary: var(--color-primary);
+  --color-primary-alt: var(--color-primary-alt);
+  --color-primary-2nd: var(--color-primary-2nd);
+  --color-primary-3rd: var(--color-primary-3rd);
+  --color-primary-4th: var(--color-primary-4th);
+  --color-secondary: var(--color-secondary);
+  --color-white: var(--color-white);
+  --color-gray: var(--color-gray);
+  --color-gray-2: var(--color-gray-2);
+  --color-subtitle: var(--color-subtitle);
+  --color-background-color-1: var(--background-color-1);
+  --color-background-color-2: var(--background-color-2);
+  --color-background-color-3: var(--background-color-3);
+  --color-background-color-4: var(--background-color-4);
+  --color-background-color-5: var(--background-color-5);
+  --color-card: var(--color-card);
+  /* --gradient-box: linear-gradient(to right, #5237f9, #ff014f);
+  --gradient-one: linear-gradient(to right bottom, #e42032, #1273eb);
+  --gradient-two: linear-gradient(to right, #ed145b, #4a11eb);
+  --gradient-three: linear-gradient(to right, #03041c, #0612b3);
+  --text-gradient-one: linear-gradient(to right, #e42032, #4a11eb); */
+  --color-heading: var(--color-heading);
+  --color-body: var(--color-body);
+  --color-dark: var(--color-dark);
+  --color-text-1: var(--color-text-1);
+  --color-light-heading: var(--color-light-heading);
+  --color-light-body: var(--color-light-body);
+  --color-border-white: var(--color-border-white);
+  --color-midgray: var(--color-midgray);
+  --color-light: var(--color-light);
+  --color-lighter: var(--color-lighter);
+  --color-lightest: var(--color-lightest);
+  --color-border: var(--color-border);
+  --color-white: var(--color-white);
+  --color-success: var(--color-success);
+  --color-danger: var(--color-danger);
+  --color-warning: var(--color-warning);
+  --color-info: var(--color-info);
+  --color-facebook: var(--color-facebook);
+  --color-twitter: var(--color-twitter);
+  --color-youtube: var(--color-youtube);
+  --color-linkedin: var(--color-linkedin);
+  --color-pinterest: var(--color-pinterest);
+  --color-instagram: var(--color-instagram);
+  --color-vimeo: var(--color-vimeo);
+  --color-twitch: var(--color-twitch);
+  --color-discord: var(--color-discord);
+  /* --font-primary: "Rajdhani", sans-serif;
+  --font-secondary: "Rubik", sans-serif; */
+  /* --font-three: "fontawesome";
+  --p-light: 300;
+  --p-regular: 400;
+  --p-medium: 500;
+  --p-semi-bold: 600;
+  --p-bold: 700;
+  --p-extra-bold: 800;
+  --p-black: 900;
+  --s-light: 300;
+  --s-regular: 400;
+  --s-medium: 500;
+  --s-semi-bold: 600;
+  --s-bold: 700;
+  --s-extra-bold: 800;
+  --s-black: 900;
+  --border-width: 2px;
+  --radius: 4px;
+  --transition: all 0.4s ease-in-out;
+  --font-size-b1: 16px;
+  --font-size-b2: 18px;
+  --font-size-b3: 22px;
+  --line-height-b1: 1.75;
+  --line-height-b2: 1.6;
+  --line-height-b3: 1.7;
+  --h1: 60px;
+  --h2: 36px;
+  --h3: 27px;
+  --h4: 24px;
+  --h5: 20px;
+  --h6: 18px; */
 }
 
 @media (prefers-color-scheme: dark) {
@@ -19,8 +178,8 @@
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer utilities {
+  .border-5 {
+    border-width: 5px;
+  }
 }
